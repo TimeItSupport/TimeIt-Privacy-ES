@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TimeIt — Política de Privacidad</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --cyan: rgb(33, 254, 240);
+            --purple: rgb(207, 112, 234);
+            --bg: #000;
+            --card: rgba(255, 255, 255, 0.04);
+            --card-border: rgba(255, 255, 255, 0.08);
+            --text: #fff;
+            --text-secondary: rgba(255, 255, 255, 0.5);
+        }
+
+        body {
+            font-family: 'Oxanium', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .stars { position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+        .star { position: absolute; border-radius: 50%; background: white; animation: pulse var(--duration) ease-in-out infinite; opacity: 0; }
+        @keyframes pulse { 0%, 100% { opacity: 0.1; } 50% { opacity: var(--max-opacity); } }
+
+        .container { position: relative; z-index: 1; max-width: 720px; margin: 0 auto; padding: 80px 24px 60px; }
+        .header { text-align: center; margin-bottom: 48px; }
+        .app-name { font-size: 42px; font-weight: 300; letter-spacing: 3px; margin-bottom: 8px; }
+        .app-name span { color: var(--cyan); }
+        .header-sub { font-size: 15px; font-weight: 400; color: var(--text-secondary); letter-spacing: 2px; }
+        .effective-date { text-align: center; font-size: 12px; color: var(--text-secondary); margin-bottom: 48px; letter-spacing: 1px; }
+
+        .section { margin-bottom: 36px; }
+        .section-title { font-size: 13px; font-weight: 600; letter-spacing: 3px; color: var(--cyan); margin-bottom: 16px; text-transform: uppercase; }
+        .card { background: var(--card); border: 1px solid var(--card-border); border-radius: 16px; padding: 28px; }
+        .card p { font-size: 14px; font-weight: 300; line-height: 1.85; color: rgba(255, 255, 255, 0.7); }
+        .card p + p { margin-top: 14px; }
+        .card ul { margin: 12px 0; padding-left: 20px; }
+        .card li { font-size: 14px; font-weight: 300; line-height: 1.85; color: rgba(255, 255, 255, 0.7); margin-bottom: 6px; }
+        .card strong { font-weight: 500; color: rgba(255, 255, 255, 0.85); }
+        .highlight { color: var(--cyan); font-weight: 400; }
+
+        .footer { text-align: center; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--card-border); }
+        .footer-slogan { font-size: 14px; font-weight: 300; letter-spacing: 2px; color: var(--text-secondary); }
+        .footer-slogan span { color: var(--purple); }
+        .footer-copy { font-size: 11px; color: rgba(255, 255, 255, 0.25); margin-top: 16px; }
+
+        @media (max-width: 480px) { .container { padding: 48px 18px 40px; } .app-name { font-size: 32px; } .card { padding: 22px; } }
+    </style>
+</head>
+<body>
+    <div class="stars" id="stars"></div>
+
+    <div class="container">
+        <div class="header">
+            <div class="app-name">Time<span>It</span></div>
+            <div class="header-sub">POLÍTICA DE PRIVACIDAD</div>
+        </div>
+
+        <div class="effective-date">Fecha de vigencia: 4 de abril de 2026</div>
+
+        <div class="section">
+            <div class="card">
+                <p>Esta Política de Privacidad describe cómo TimeIt ("nosotros", "nuestro" o "la app") recopila, utiliza y protege tu información cuando usas TimeIt : Cronómetro Infinito y TimeIt para Apple Watch (colectivamente, "los Servicios") en iPhone, iPad, Mac y Apple Watch.</p>
+                <p>Al usar los Servicios, aceptas la recopilación y el uso de información según lo descrito en esta política. Si no estás de acuerdo, por favor no utilices los Servicios.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Información Que Recopilamos</div>
+            <div class="card">
+                <p><strong>Información de Cuenta (Opcional)</strong></p>
+                <p>TimeIt funciona sin necesidad de crear una cuenta. Puedes opcionalmente iniciar sesión con Iniciar sesión con Apple para habilitar la sincronización en la nube entre tus dispositivos. Cuando inicias sesión, Apple nos proporciona:</p>
+                <ul>
+                    <li>Un identificador único de usuario (token de Apple ID)</li>
+                    <li>Tu dirección de correo electrónico (o una dirección de relay privada si eliges ocultar tu correo)</li>
+                    <li>Tu nombre para mostrar (si Apple lo proporciona)</li>
+                </ul>
+                <p>No recibimos ni almacenamos tu contraseña de Apple ID. La autenticación es gestionada completamente por el servicio seguro de Iniciar sesión con Apple.</p>
+
+                <p><strong>Datos de Actividad</strong></p>
+                <p>Cuando usas TimeIt, la app almacena los siguientes datos relacionados con tus actividades y sesiones:</p>
+                <ul>
+                    <li>Los nombres de las actividades que creas</li>
+                    <li>Fechas de inicio, fechas de finalización y duraciones de las sesiones</li>
+                    <li>Estado del temporizador (en ejecución, pausado o detenido)</li>
+                    <li>Configuraciones de recordatorios (días, horarios y ajustes de repetición)</li>
+                    <li>Marcas de tiempo de cuándo se crearon y actualizaron las actividades por última vez</li>
+                </ul>
+                <p>Si no has iniciado sesión, todos los datos de actividad se almacenan <strong>únicamente de forma local en tu dispositivo</strong> usando almacenamiento en el dispositivo (UserDefaults). Estos datos nunca salen de tu dispositivo a menos que elijas iniciar sesión.</p>
+                <p>Si has iniciado sesión, los datos de actividad se sincronizan con Google Firebase Firestore para permitir la sincronización en la nube entre tus dispositivos. Tus datos se almacenan en una colección de documentos privada accesible solo para tu cuenta autenticada.</p>
+
+                <p><strong>Identificador de Dispositivo</strong></p>
+                <p>TimeIt genera un identificador de dispositivo usando el identificador de proveedor de Apple (identifierForVendor) o un UUID generado localmente. Este identificador se usa exclusivamente para determinar qué dispositivo inició una sesión de cronómetro, evitando conflictos cuando la misma actividad se accede desde múltiples dispositivos. Este identificador no se usa con fines de seguimiento ni de publicidad y no se comparte con terceros.</p>
+
+                <p><strong>Información de Suscripción</strong></p>
+                <p>TimeIt ofrece suscripciones dentro de la app (TimeIt Pro) y una compra única (TimeIt para Apple Watch) a través del App Store de Apple. Todo el procesamiento de pagos es gestionado completamente por Apple. No recopilamos, procesamos ni almacenamos ninguna información de pago, números de tarjeta de crédito ni datos de facturación. Solo recibimos el estado de tu suscripción (activa o inactiva) a través del framework StoreKit de Apple para determinar qué funciones desbloquear.</p>
+
+                <p><strong>Preferencias Locales</strong></p>
+                <p>La app almacena tus preferencias de forma local en tu dispositivo, incluyendo el idioma seleccionado, ajustes de sonido/silencio, modo de agrupación por períodos y estado de finalización del tutorial inicial. Estas preferencias se almacenan en el dispositivo (UserDefaults) y nunca se transmiten a ningún servidor.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Información Que No Recopilamos</div>
+            <div class="card">
+                <p>TimeIt está diseñado con la privacidad como principio fundamental. Queremos ser explícitos sobre lo que <span class="highlight">no</span> recopilamos:</p>
+                <ul>
+                    <li><strong>Sin analíticas ni seguimiento:</strong> No utilizamos ningún SDK de analíticas, seguimiento o medición de terceros. No rastreamos tu comportamiento, vistas de pantalla, patrones de interacción ni hábitos de uso.</li>
+                    <li><strong>Sin publicidad:</strong> No mostramos anuncios ni integramos ningún SDK de publicidad. No recopilamos datos con fines publicitarios.</li>
+                    <li><strong>Sin datos de ubicación:</strong> No accedemos, recopilamos ni almacenamos tu ubicación geográfica.</li>
+                    <li><strong>Sin contactos ni archivos personales:</strong> No accedemos a tus contactos, fotos, cámara, micrófono ni archivos.</li>
+                    <li><strong>Sin datos de salud ni actividad física:</strong> No nos integramos con Apple Health ni HealthKit.</li>
+                    <li><strong>Sin venta de datos:</strong> No vendemos, alquilamos ni intercambiamos tu información personal con terceros por ningún motivo.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Cómo Utilizamos Tu Información</div>
+            <div class="card">
+                <p>Utilizamos la información que recopilamos únicamente para los siguientes fines:</p>
+                <ul>
+                    <li><strong>Para proporcionar los Servicios:</strong> Almacenar tus actividades, sesiones y recordatorios para que la app funcione según lo previsto.</li>
+                    <li><strong>Para habilitar la sincronización en la nube:</strong> Si eliges iniciar sesión, sincronizar tus datos entre tu iPhone, iPad, Mac y Apple Watch para que tu progreso sea consistente en todos los dispositivos.</li>
+                    <li><strong>Para gestionar tu suscripción:</strong> Determinar si tienes una suscripción activa de TimeIt Pro para desbloquear las funciones correspondientes en tus dispositivos.</li>
+                    <li><strong>Para entregar notificaciones locales:</strong> Enviarte notificaciones de recordatorio que configuras dentro de la app. Todas las notificaciones se programan localmente en tu dispositivo. No utilizamos servidores de notificaciones push.</li>
+                    <li><strong>Para prevenir conflictos de sesión:</strong> Usar el identificador de dispositivo para asegurar que una sesión de cronómetro iniciada en un dispositivo no sea sobrescrita accidentalmente por otro dispositivo.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Almacenamiento y Seguridad de Datos</div>
+            <div class="card">
+                <p><strong>Almacenamiento Local:</strong> Los datos de actividad y las preferencias se almacenan en tu dispositivo usando UserDefaults de Apple. Estos datos permanecen en tu dispositivo y están protegidos por la seguridad integrada de tu dispositivo (código de acceso, Face ID, Touch ID).</p>
+                <p><strong>Almacenamiento en la Nube:</strong> Si inicias sesión con tu cuenta de Apple, tus datos de actividad se almacenan en Google Firebase Firestore. Los datos se transmiten usando cifrado TLS estándar de la industria en tránsito y están cifrados en reposo en los servidores de Firebase. Tus datos se almacenan en una colección privada protegida por reglas de seguridad que garantizan que solo tu cuenta autenticada pueda leer o escribir tus datos.</p>
+                <p><strong>Respaldo de Datos:</strong> La app mantiene una copia de respaldo local de tus datos de actividad en tu dispositivo. Si los datos principales se corrompen, la app intenta recuperarlos automáticamente desde esta copia de respaldo.</p>
+                <p>Aunque implementamos medidas de seguridad comercialmente razonables, ningún método de almacenamiento electrónico o transmisión es 100% seguro. No podemos garantizar la seguridad absoluta de tus datos.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Servicios de Terceros</div>
+            <div class="card">
+                <p>TimeIt utiliza los siguientes servicios de terceros:</p>
+                <ul>
+                    <li><strong>Iniciar sesión con Apple:</strong> Para la autenticación opcional de cuenta. Regido por la Política de Privacidad de Apple (<a href="https://www.apple.com/legal/privacy/" style="color: var(--cyan); text-decoration: none;">apple.com/legal/privacy</a>).</li>
+                    <li><strong>Google Firebase Firestore:</strong> Para la sincronización opcional de datos en la nube. Regido por la Política de Privacidad de Google (<a href="https://policies.google.com/privacy" style="color: var(--cyan); text-decoration: none;">policies.google.com/privacy</a>).</li>
+                    <li><strong>Google Firebase Authentication:</strong> Para gestionar los tokens de autenticación cuando inicias sesión con Apple. Regido por la misma Política de Privacidad de Google.</li>
+                    <li><strong>Apple StoreKit:</strong> Para la gestión de compras dentro de la app y suscripciones. Todos los datos de pago son procesados por Apple y están regidos por la Política de Privacidad de Apple.</li>
+                </ul>
+                <p>No compartimos tus datos personales con ningún otro servicio de terceros, socios o afiliados más allá de lo descrito anteriormente.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Retención y Eliminación de Datos</div>
+            <div class="card">
+                <p><strong>Datos Locales:</strong> Tus datos locales permanecen en tu dispositivo hasta que elimines la app o los borres manualmente. Desinstalar la app elimina todos los datos almacenados localmente.</p>
+                <p><strong>Datos en la Nube:</strong> Si inicias sesión, tus datos en la nube se conservan en Firebase Firestore mientras tu cuenta exista. Cuando eliminas una actividad en la app, esta se marca como eliminada en la nube y deja de ser accesible.</p>
+                <p><strong>Eliminación de Cuenta:</strong> Puedes eliminar tu cuenta en cualquier momento desde la app (pestaña Planes → sección de Cuenta → Eliminar Cuenta). Al eliminar tu cuenta se borra permanentemente tu registro de autenticación y todos los datos asociados en la nube de Firebase. Los datos locales en tu dispositivo se preservan para que no pierdas tu información si eliminas tu cuenta por error — puedes continuar usando la app sin cuenta.</p>
+                <p><strong>Cerrar Sesión:</strong> Puedes cerrar sesión en cualquier momento desde la app. Cerrar sesión detiene la sincronización en la nube pero preserva tus datos locales en el dispositivo.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Privacidad de Menores</div>
+            <div class="card">
+                <p>TimeIt está clasificado para todas las edades y no recopila intencionalmente información personal de menores de 13 años (o la edad aplicable en tu jurisdicción). La app puede usarse sin crear una cuenta ni proporcionar información personal alguna. Si crees que un menor ha proporcionado información personal a través de Iniciar sesión con Apple, contáctanos y eliminaremos dicha información de inmediato.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Tus Derechos</div>
+            <div class="card">
+                <p>Dependiendo de tu jurisdicción, puedes tener los siguientes derechos respecto a tus datos personales:</p>
+                <ul>
+                    <li><strong>Derecho de Acceso:</strong> Puedes ver todos tus datos de actividad directamente dentro de la app en cualquier momento.</li>
+                    <li><strong>Derecho de Eliminación:</strong> Puedes eliminar actividades individuales, sesiones individuales o tu cuenta completa desde la app.</li>
+                    <li><strong>Derecho de Portabilidad:</strong> Tus datos de actividad son visibles y accesibles dentro de la app, incluyendo fechas de sesión, duraciones y totales.</li>
+                    <li><strong>Derecho a Retirar el Consentimiento:</strong> Puedes cerrar sesión en cualquier momento para detener la sincronización en la nube, o usar la app sin nunca iniciar sesión.</li>
+                    <li><strong>Derecho de Rectificación:</strong> Puedes renombrar actividades y eliminar sesiones para corregir tus datos en cualquier momento.</li>
+                </ul>
+                <p>Para cualquier solicitud relacionada con datos que no pueda ser cumplida a través de la app, contáctanos a la dirección de correo electrónico que se indica a continuación.</p>
+                <p><strong>Para usuarios en el Espacio Económico Europeo (EEE):</strong> Nuestra base legal para procesar tus datos es tu consentimiento (al elegir iniciar sesión) y la ejecución de nuestro contrato contigo (proporcionar los Servicios). Puedes retirar tu consentimiento en cualquier momento cerrando sesión o eliminando tu cuenta.</p>
+                <p><strong>Para usuarios en California (CCPA):</strong> No vendemos tu información personal. No utilizamos tu información para publicidad dirigida. Tienes derecho a saber qué datos recopilamos, a solicitar su eliminación y a no ser discriminado por ejercer tus derechos de privacidad.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Apple Watch</div>
+            <div class="card">
+                <p>TimeIt para Apple Watch es una app completamente independiente que puede funcionar sin un iPhone. La app del Apple Watch almacena datos de actividad localmente en el reloj. Cuando está conectado, los datos se sincronizan entre tu Apple Watch e iPhone usando el framework WatchConnectivity de Apple y, si has iniciado sesión, a través de Firebase Firestore. Las mismas prácticas de privacidad descritas en esta política aplican a la app del Apple Watch.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Cambios a Esta Política</div>
+            <div class="card">
+                <p>Podemos actualizar esta Política de Privacidad de vez en cuando. Cualquier cambio se publicará en esta página con una fecha de vigencia actualizada. Te recomendamos revisar esta página periódicamente. Tu uso continuado de los Servicios después de la publicación de los cambios constituye tu aceptación de la política actualizada.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Contáctanos</div>
+            <div class="card">
+                <p>Si tienes preguntas, inquietudes o solicitudes relacionadas con esta Política de Privacidad o tus datos personales, contáctanos en:</p>
+                <p style="margin-top: 16px; text-align: center;"><a href="mailto:helptimeitapp@outlook.com" style="color: var(--cyan); text-decoration: none; font-weight: 500; letter-spacing: 1px;">helptimeitapp@outlook.com</a></p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div class="footer-slogan">Cronometra lo que quieras. Cronométralo en sesiones. <span>Cronométralo para siempre.</span></div>
+            <div class="footer-copy">&copy; 2026 TimeIt. Todos los derechos reservados.</div>
+        </div>
+    </div>
+
+    <script>
+        const container = document.getElementById('stars');
+        const count = 100;
+        for (let i = 0; i < count; i++) {
+            const star = document.createElement('div');
+            star.classList.add('star');
+            star.style.left = Math.random() * 100 + '%';
+            star.style.top = Math.random() * 100 + '%';
+            const size = 1 + Math.random() * 2;
+            star.style.width = size + 'px';
+            star.style.height = size + 'px';
+            star.style.setProperty('--duration', (2 + Math.random() * 4) + 's');
+            star.style.setProperty('--max-opacity', (0.3 + Math.random() * 0.7).toFixed(2));
+            star.style.animationDelay = Math.random() * 5 + 's';
+            container.appendChild(star);
+        }
+    </script>
+</body>
+</html>
